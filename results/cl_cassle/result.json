@@ -1,0 +1,31 @@
+{
+  "model": "cl_cassle",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "avg_acc_6tasks",
+  "value": 0.7363888888888889,
+  "baseline": 0.6977777777777778,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.7078
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-28 14:59:09",
+  "extra": {
+    "scenario": "SSL kNN20",
+    "ref_sequential": 0.6977777777777778,
+    "epochs": 15,
+    "loss_curve": "mean over tasks, 100 positions",
+    "light_reimplementation": true,
+    "seed": 777,
+    "train_min": 3.3,
+    "peak_vram_gb": 1.08,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 68.71923967997233,
+  "last10_loss": 21.58764688382646,
+  "steps": 100,
+  "gpu_h": 0.055,
+  "end": "2026-12-28 15:02:28"
+}

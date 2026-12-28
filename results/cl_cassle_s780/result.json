@@ -1,0 +1,32 @@
+{
+  "model": "cl_cassle_s780",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "avg_acc_6tasks",
+  "value": 0.7405555555555555,
+  "baseline": 0.6433333333333333,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.6533
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-29 05:30:08",
+  "extra": {
+    "prox": 0,
+    "scenario": "SSL kNN20",
+    "ref_sequential": 0.6433333333333333,
+    "epochs": 15,
+    "loss_curve": "mean over tasks, 100 positions",
+    "light_reimplementation": true,
+    "seed": 780,
+    "train_min": 3.3,
+    "peak_vram_gb": 1.08,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 68.24242410948781,
+  "last10_loss": 20.817487788280655,
+  "steps": 100,
+  "gpu_h": 0.055,
+  "end": "2026-12-29 05:33:26"
+}
