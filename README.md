@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| CaSSLe | `representation.feature_embedding` | self_supervised (continual) | from_scratch, S budget | pass | 0.736 | 4 / 4 |
+| CaSSLe | `representation.feature_embedding` | self_supervised (continual) | from_scratch, S budget | pass | 0.736 | 5 / 5 |
 
 ## Method
 
@@ -30,8 +30,9 @@ Value: kNN-20 accuracy over all 36 classes.
 | 778 | `cl_cassle_s778` | 0.734 | 0.656 | 0.666 | 68.262 -> 21.462 | pass |
 | 779 | `cl_cassle_s779` | 0.732 | 0.666 | 0.676 | 67.302 -> 20.565 | pass |
 | 780 | `cl_cassle_s780` | 0.741 | 0.643 | 0.653 | 68.242 -> 20.817 | pass |
+| 781 | `cl_cassle_s781` | 0.753 | 0.666 | 0.676 | 72.249 -> 22.745 | pass |
 
-All 4 finished seeds: mean 0.736, range 0.732 - 0.741 (failed runs included).
+All 5 finished seeds: mean 0.739, range 0.732 - 0.753 (failed runs included).
 
 ![training loss](curve.png)
 
